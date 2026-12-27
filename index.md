@@ -6,12 +6,10 @@ sidebar:
 author_profile: true
 ---
 
-Welcome to my personal site. I am a mathematician, researcher, and developer. I love to learn, ask questions, and build things.
+Welcome to my personal site. I am a mathematician, researcher, and systems programmer.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raymond-tana-0840121a7/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/RaymondTana)
-
-![Raymond Tana headshot](./my_assets/images/headshot.jpeg)
 
 ## About Me
 
@@ -26,5 +24,3 @@ Welcome to my personal site. I am a mathematician, researcher, and developer. I 
 </div>
 
 <script src="{{ '/my_assets/js/logo.js' | relative_url }}"></script>
-
-(This is an *epicycle* drawing)
