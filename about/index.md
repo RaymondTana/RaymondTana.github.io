@@ -74,3 +74,7 @@ I work at Modal as an Member of Technical Staff.
 - I love to code; especially mathy games and visualizations. You can see some of my creations on my [Khan Academy profile](https://www.khanacademy.org/profile/kaid_952911577858513019620187/projects), or read about it [in my post here](https://raymondtana.github.io/projects/pages/KA.html)!
 - I am the proud parent of many houseplants.
 - I recently changed my legal name and made a [Youtube video](https://www.youtube.com/watch?v=ZBRAxkyvkqY) detailing general advice for the process and my experience.
+
+<div style="text-align:center; margin:1rem 0;">
+  <canvas id="logoRT" width="600" height="300"></canvas>
+</div>
