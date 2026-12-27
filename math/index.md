@@ -19,6 +19,6 @@ For a primer and an introductory video, visit the [AIT landing page](pages/AIT_l
 
 ## Undergraduate
 
-I holds two **Bachelors of Science (BS) in Mathematics (with honors) and Physics** from Penn State University.
+I hold two **Bachelors of Science (BS) in Mathematics (with honors) and Physics** from Penn State University.
 
 Read more about my undergraduate math on the [Undergraduate Math](pages/undergraduate.html) page.
